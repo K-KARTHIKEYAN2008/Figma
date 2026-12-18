@@ -1,5 +1,5 @@
 # Ex09 Event Registration Web Application
-## Date:
+## Date:18/12/2026
 
 ## AIM:
 To design, develop and deploy a web application for event registration using Figma UI tool.
@@ -34,9 +34,219 @@ Link frames to show navigation or interactions.
 Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
+HTML:
 
+
+        <!DOCTYPE html>
+    <html>
+    <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="globals.css">
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+    <div class="iphone" ><img class="nigga" src="img/nigga-1.png" />
+    <div class="rectangle" ></div>
+    <div class="div" ></div>
+    <div class="text-wrapper" >LOGIN</div>
+    <div class="text-wrapper-2" >REGISTER</div></div>
+    </body>
+    </html>
+    
+    
+        <!DOCTYPE html>
+    <html>
+    <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="globals.css">
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+    <div class="iphone" ><img class="nigga" src="img/nigga-1.png" />
+    <div class="rectangle" ></div>
+    <div class="div" ></div>
+    <div class="rectangle-2" ></div>
+    <div class="rectangle-3" ></div>
+    <div class="rectangle-4" ></div>
+    <div class="text-wrapper" >CRICKET</div>
+    <div class="text-wrapper-2" >FOOTBALL</div>
+    <div class="text-wrapper-3" >RELAY 400</div>
+    <div class="text-wrapper-4" >100M RUN</div>
+    <div class="text-wrapper-5" >VOLLEYBALL</div></div>
+    </body>
+    </html>
+    
+    
+        <!DOCTYPE html>
+    <html>
+    <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="globals.css">
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+    <div class="iphone" ><img class="nigga" src="img/nigga-1.png" />
+    <div class="rectangle" ></div>
+    <div class="div" ></div>
+    <div class="rectangle-2" ></div>
+    <div class="rectangle-3" ></div>
+    <div class="text-wrapper" >NAME</div>
+    <div class="text-wrapper-2" >REG.NO</div>
+    <div class="text-wrapper-3" >BLOOD</div>
+    <div class="text-wrapper-4" >PHONE</div>
+    <div class="text-wrapper-5" >ENTER YOUR NAME</div>
+    <div class="text-wrapper-6" >ENTER YOUR REG.NO</div>
+    <div class="text-wrapper-7" >ENTER YOUR BLOOD GROUP</div>
+    <div class="text-wrapper-8" >ENTER YOUR PHONE NUMBER</div></div>
+    </body>
+    </html>
+    
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Registration Complete</title>
+      <link rel="stylesheet" href="globals.css" />
+      <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+      <div class="iphone">
+        <img class="confirmation-icon" src="img/confirmation-1.png" alt="Registration confirmation illustration" />
+        
+        <div class="thanks-for-register">
+          THANKS FOR <br /> REGISTERING
+        </div>
+        
+        <a href="index.html" class="return-button">
+          <div class="rectangle"></div>
+          <div class="text-wrapper">RETURN TO HOME</div>
+        </a>
+      </div>
+    </body>
+    </html>
+
+CSS:
+
+    @import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+    * {
+     -webkit-font-smoothing: antialiased;
+     box-sizing: border-box;
+    }
+    html,
+    body {
+     margin: 0px;
+     min-height: 100%;
+    }
+    /* a blue color as a generic focus style */
+    button:focus-visible {
+     outline: 2px solid #4a90e2 !important;
+     outline: -webkit-focus-ring-color auto 5px !important;
+    }
+    a {
+     text-decoration: none;
+    }
+    /* @FONTWARNING[{"type": "restricted", "family": "Inter-Regular", "weight": "400", "style": "normal", "allowsCrossO
+    @font-face {
+     font-family: "Inter-Regular";
+     sr
+    
+     .iphone {
+                    background-color: #ffffff;
+                    width: 100%;
+                    min-width: 393px;
+                    min-height: 852px;
+                    position: relative;
+    }
+    .iphone .nigga {
+     position: absolute
+    ;
+     top:
+    0
+    ;
+     left:
+    0
+    ;
+     width: 393px
+    ;
+     height: 852px
+    ;
+     aspect-ratio: 0.67
+    ;
+     object-fit: cover
+    ;
+    }
+    .iphone .rectangle {
+     top: 323px
+    ;
+     position: absolute
+    ;
+     left: 36px
+    ;
+     width: 321px
+    ;
+     height: 75px
+    ;
+     background-color: #d9d9d9
+    ;
+     border:
+    1px solid
+    ;
+     border-color: #000000
+    ;
+     box-shadow:
+    0px
+    4px
+    4px #00000040
+    ;
+    }
+    .iphone .div {
+     top: 533px
+    ;
+     position: absolute
+    ;
+     left: 36px
+    ;
+     width: 321px
+    ;
+     height: 75px
+    ;
+     background-color: #d9d9d9
+    ;
+     border:
+    1px solid
+    ;
+     border-color: #000000
+    ;
+     box-shadow:
+    0px
+    4px
+    4px #00000040
+    ;
+    }
+    .iphone .text-wrapper {
+     position: absolute
+    ;
+     top: 332px
+    ;
+     left: 116px
+    ;
+     width: 273px
+    ;
+     font-family:
+    "Inter-Regular
+    ", Helvetica
+    ;
 
 ## OUTPUT:
+
+<img width="1911" height="896" alt="Screenshot 2026-12-18 193135" src="https://github.com/user-attachments/assets/79d6e1b9-92bc-4374-91b2-dcad55578b2f" />
+<img width="1917" height="836" alt="Screenshot 2026-12-18 193149" src="https://github.com/user-attachments/assets/33cbcd0a-6b4c-4691-b422-f2f8c0f61e58" />
+<img width="1917" height="845" alt="Screenshot 2026-12-18 193206" src="https://github.com/user-attachments/assets/8f685696-2f59-4e9a-b7a6-f8a529b32400" />
+<img width="1915" height="841" alt="Screenshot 2026-12-18 193219" src="https://github.com/user-attachments/assets/b713ce1b-0096-473c-9689-4e7e2b81e243" />
 
 
 ## RESULT:
